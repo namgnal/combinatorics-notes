@@ -1,0 +1,20 @@
+{
+  "id": "binary-cyclic-abelian-fourth-powers",
+  "title": "Lengths of binary words cyclically avoiding abelian fourth powers",
+  "statement": "For every positive integer $n\\ne 8$, does there exist a binary word $w$ of length $n$ such that, in its periodic repetition, for every starting position $0\\le i\\le n-1$ and every block length $1\\le p\\le n-1$, the four consecutive blocks of length $p$ starting at $i,i+p,i+2p,i+3p$ do not all contain the same number of ones? Blocks may wrap around the period more than once.",
+  "why_open": "Peltomäki and Whiteland pose this question in Section 6 of Avoiding abelian powers cyclically (2020). They exclude length 8 and report tests below 150. A public set of 999 explicit witnesses and an exhaustive checker verify all lengths through 1000 except 8. A finite verification leaves the assertion for arbitrary n unresolved. OEIS A334831 records the associated exact counts.",
+  "references": [
+    "https://arxiv.org/abs/2006.06307",
+    "https://oeis.org/A334831",
+    "https://github.com/namgnal/combinatorics-notes/blob/v2026.12.03/materials/cyclic-abelian-powers/lengths/LENGTHS.md"
+  ],
+  "fields": [
+    "Combinatorics"
+  ],
+  "authors": [
+    "Jarkko Peltomäki",
+    "Markus A. Whiteland"
+  ],
+  "year": 2020,
+  "proposer": "namgnal"
+}
