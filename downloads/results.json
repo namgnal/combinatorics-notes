@@ -1,0 +1,952 @@
+[
+  {
+    "id": "1",
+    "slug": "window-sum-profiles",
+    "topic": "sums",
+    "kind": "finite",
+    "title": "Window-sum profiles of optimal circular permutations",
+    "title_zh": "最优圆排列的窗口和分布",
+    "summary": "For n=k²+1, the numbers of optimal profiles for k=2,3,4,5 are 1, 1, 7 and 192. The table gives all 201 profiles; a separate argument characterizes extremal sparsity for general k.",
+    "summary_zh": "在 $n=k^2+1$ 的最优圆排列中，统计每个可能窗和值出现几次。$k=2,3,4,5$ 时，全部分布分别有 1、1、7、192 种。另外对所有 $k$，最优排列里居于最大与最小之间的窗和值至少出现 $k-1$ 次，恰好达到这个界当且仅当 $k$ 为偶数；全部达到者已分类计数",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#window-sum-profiles",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/multisets/README",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/multisets/AUDIT-ENUM",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/multisets/AUDIT-SPARSE"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/multisets/counts.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/sums.bib"
+  },
+  {
+    "id": "2",
+    "slug": "torus-saturation",
+    "topic": "tori",
+    "kind": "theorem",
+    "title": "Saturation of the toric no-three-in-line bound at every width",
+    "title_zh": "每种宽度的环面都能达到每列两点",
+    "summary": "Every width z≥2 attains 2z points at some height. For width 2p with prime p≥5, the first such height is 2p². The general minimum height is open.",
+    "summary_zh": "Skotnica（2016）问，每一宽度 $z\\ge2$ 是否都存在某个高度，使没有三点共线的点集达到每列两点的上限。答案是肯定的，证明给出高度和构造。另一个问题问首次达到上限的高度，对每个素数 $p\\ge5$，宽 $2p$ 的准确答案为 $2p^2$，还覆盖一族平方自由宽度",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#torus-saturation",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/prime-power-tori/PRIMARY-FACTORIZATION",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/prime-power-tori/PRIMARY-FACTORIZATION-AUDIT"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/prime-power-tori/verify_saturation.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/tori.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/torus-saturation.bib"
+  },
+  {
+    "id": "3",
+    "slug": "circular-inverse-two-one",
+    "topic": "sums",
+    "kind": "family",
+    "title": "Circular window sums for k congruent to one modulo four",
+    "title_zh": "窗口长度模 4 余 1 时的两个余数类",
+    "summary": "For k≥5, k≡1 mod 4, n≥2k and 2n≡±1 mod k, the optimal range is (k+3)/2 for odd n and (k+1)/2 for even n. The odd-order construction was already known.",
+    "summary_zh": "$k\\ge5$、$k\\equiv1\\pmod4$、$n\\ge2k$ 且 $2n\\equiv\\pm1\\pmod k$ 时，最优极差在奇数 $n$ 为 $(k+3)/2$、偶数 $n$ 为 $(k+1)/2$。同时求得最优绝对偏差与单侧超额",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#circular-inverse-two-one",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/inverse-two/FIVE-SEED",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/inverse-two/AUDIT-BASE5"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/inverse-two/audit_base5.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/circular-inverse-two-one.bib"
+  },
+  {
+    "id": "4",
+    "slug": "circular-bezout",
+    "topic": "sums",
+    "kind": "family",
+    "title": "Bézout lifts and exact circular window discrepancy",
+    "title_zh": "窗口长度模 4 余 3 时的极差与 Bézout 递推",
+    "summary": "For k≡3 mod 4, even n≥2k and 2n≡±1 mod k, the optimal range is (k+3)/2. The note evaluates an earlier construction and gives a lift along a general Bézout identity.",
+    "summary_zh": "$k\\equiv3\\pmod4$、$n\\ge2k$ 为偶数且 $2n\\equiv\\pm1\\pmod k$ 时，最小极差恰为 $(k+3)/2$。一般整数关系 $hk=tn\\pm1$ 还给出保留对称界的构造，从 $(n,k)$ 递推至 $(n+2h,k+2t)$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#circular-bezout",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/BEZOUT",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/AUDIT"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/check_bezout.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/circular-bezout.bib"
+  },
+  {
+    "id": "5",
+    "slug": "torus-period",
+    "topic": "tori",
+    "kind": "theorem",
+    "title": "An effective period for no-three-in-line sets on rectangular tori",
+    "title_zh": "所有宽度的显式周期界",
+    "summary": "For width z≥2, the optimum depends on the height n only through gcd(n,z^(2z−1)). Skotnica previously established periodicity; the explicit period gives a finite search for the least one.",
+    "summary_zh": "对固定宽度 $z\\ge2$ 的环面无三点共线问题，若高度 $n$ 任意，最大点数只取决于 $\\gcd(n,z^{2z-1})$。因而 $z^{2z-1}$ 一定是周期，并有一个对每个宽度保证终止的算法求最小周期。Skotnica 早已证明周期存在；此处把一般存在性变成具体界，最小周期的通式仍未知",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#torus-period",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/prime-power-tori/ALL-WIDTH-PERIOD",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/prime-power-tori/ALL-WIDTH-AUDIT"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/prime-power-tori/verify_compression.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/tori.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/tori.bib"
+  },
+  {
+    "id": "6",
+    "slug": "covering-odd",
+    "topic": "covering",
+    "kind": "family",
+    "title": "Odd circumferences for binary covering sequences",
+    "title_zh": "近半汉明半径的奇数周长",
+    "summary": "For even n and radius n/2−1, an odd circumference m>n is feasible exactly when m≥n+3. The full spectrum of shorter odd lengths remains open.",
+    "summary_zh": "在偶数维 $n$、半径 $n/2-1$ 的循环二进覆盖问题中，奇数周长 $m>n$ 可行恰当 $m\\ge n+3$。对 $m<n$ 另有若干无穷可行族和特定序列的完整判据，任意序列的全谱仍开放",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#covering-odd",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/binary-covering-sequences/odd/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/binary-covering-sequences/odd/verify.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/covering.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/covering-odd.bib"
+  },
+  {
+    "id": "7",
+    "slug": "ranges-next-to-multiples",
+    "topic": "sums",
+    "kind": "theorem",
+    "title": "Optimal window-sum ranges for n=qk±1",
+    "title_zh": "圆排列 n=qk±1 的最小窗口极差",
+    "summary": "For n=qk+1 the optimum is k, increasing to k+1 exactly when q is even and k is odd. The proof treats the minus progression and its exceptional boundary case separately, with credit to the earlier arrangements.",
+    "summary_zh": "Yang–Zhang（2026）问怎样确定其余所有 $n=qk+1$ 的最小连续 $k$ 项和极差。对 $k\\ge2$，答案通常为 $k$，恰在 $q$ 偶、$k$ 奇时为 $k+1$。另求得 $qk-1$ 全族。原文另编号的问题 1 要求分类所有最优和多重集，仍开放",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#ranges-next-to-multiples",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/README",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/AUDIT"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/circular-window-range/verify.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/ranges-next-to-multiples.bib"
+  },
+  {
+    "id": "8",
+    "slug": "prime-power-cap",
+    "topic": "tori",
+    "kind": "family",
+    "title": "Toric caps at prime-power widths",
+    "title_zh": "素数幂宽度下达到容量上限的构造",
+    "summary": "At width p^a the height p^(3a−1) suffices to attain 2p^a points. This improves the cited sufficient height for p≥5 and a≥2 and leaves the general minimum height open.",
+    "summary_zh": "素数幂宽度的环面上每条直线至多取两点。宽为 $p^a$ 时，高度 $p^{3a-1}$ 就能达到绝对上限 $2p^a$。对全部 $p\\ge5,a\\ge2$，这一高度比 Skotnica 2019 年证明充分的高度低；最小可能高度尚未确定",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#prime-power-cap",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/prime-power-tori/README",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/prime-power-tori/AUDIT"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/prime-power-tori/verify_torus.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/tori.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/prime-power-cap.bib"
+  },
+  {
+    "id": "9",
+    "slug": "cyclic-fourths-growth",
+    "topic": "words",
+    "kind": "bound",
+    "title": "Exponential growth for cyclic abelian-fourth-power avoidance",
+    "title_zh": "循环二进制词的指数增长下界",
+    "summary": "For the rooted cyclic words in OEIS A334831, the limsup of the nth root of the count is at least 1.1722990024. Each sufficiently late interval of fixed positive relative width contains a length satisfying an exponential lower bound.",
+    "summary_zh": "对任意固定的正相对宽度，每个充分靠后的长度区间里，都有一个长度 $n$ 拥有指数多个避免四段连续等组成子串的二进循环词。计数的 $n$ 次根上极限至少是 1.1722990024；分别指定每个长度的存在性仍开放",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#cyclic-fourths-growth",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/cyclic-abelian-powers/README",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/cyclic-abelian-powers/AUDIT"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/cyclic-abelian-powers/verify_cyclic_fourths.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/words.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/words.bib"
+  },
+  {
+    "id": "10",
+    "slug": "linear-steiner-limit",
+    "topic": "steiner",
+    "kind": "bound",
+    "title": "A computable limit for linear block-avoiding Steiner sequencings",
+    "title_zh": "直线 Steiner 窗口极限与可计算逼近",
+    "summary": "The optimal linear-window proportion converges along the admissible orders. A pairwise-independent coupling characterizes the limit and finite linear programs approximate it. Its exact value remains open.",
+    "summary_zh": "Blackburn–Etzion 问题 4 的最优比例沿全部允许阶数确实收敛。极限等于三个两两独立的均匀随机数能保证的最大跨度下界，还能由有限线性规划以给定误差逼近。目前在 $28/97$ 与 $3/10$ 之间，准确值仍未知",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#linear-steiner-limit",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/linear/SEED-FREE",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/linear/SEED-FREE-REVIEW"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/linear/fractional_97.txt.gz",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/steiner.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/linear-steiner-limit.bib"
+  },
+  {
+    "id": "11",
+    "slug": "minimum-covering-length",
+    "topic": "covering",
+    "kind": "theorem",
+    "title": "Shortest binary covering cycles at Hamming radius n/2−1",
+    "title_zh": "近半汉明半径下的最短循环覆盖串",
+    "summary": "For every positive even n the shortest circumference is the smallest positive even integer that does not divide n. Every feasible even circumference has an explicit two-run construction.",
+    "summary_zh": "Chung–Cooper 二进循环覆盖问题。在偶数维 $n$、容许 $n/2-1$ 位误差时，最短循环串长度恰为不整除 $n$ 的最小正偶数。还判定了每个偶数长度能否达到；任意半径和所有奇数长度的一般问题仍开放",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#minimum-covering-length",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/binary-covering-sequences/README",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/binary-covering-sequences/AUDIT"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/binary-covering-sequences/check_near_half.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/covering.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/covering.bib"
+  },
+  {
+    "id": "12",
+    "slug": "penney-fair-races",
+    "topic": "races",
+    "kind": "theorem",
+    "title": "Fair pairs in Penney's game for every coin bias",
+    "title_zh": "对任意硬币偏置都公平的 Penney 词对",
+    "summary": "A path bijection gives a positive-density family of equal-weight word pairs outside the two families in Drexel, Peng and Richey's Problem 27. The note explains the leading-coefficient qualification in the original wording.",
+    "summary_zh": "Drexel、Peng、Richey（2025）问题 27。在抛硬币等待两个指定词先出现的比赛中，构造出原文两类之外的一族词对，对任意相同的抛币偏置，两词各有一半胜率。给出保持长度和正面次数的逐条配对。词对数量达到题意的最优数量级；原文若严格要求首项系数为 1，已有计数上界排除了这一要求",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#penney-fair-races",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/penney-word-races/README",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/penney-word-races/AUDIT"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/penney-word-races/verify.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/races.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/races.bib"
+  },
+  {
+    "id": "13",
+    "slug": "ternary-fibres",
+    "topic": "zero-sums",
+    "kind": "finite",
+    "title": "Ternary fibres and the plus-minus Davenport constant at n=29",
+    "title_zh": "带符号零和中的三元纤维与 n=29",
+    "summary": "The named case C₃ ⊕ C₈₇ has constant 8. A short proof also treats n=15 and gives a recursion for subset-sum concentration in a ternary plane.",
+    "summary_zh": "Marchan 等人列出的 $C_3\\oplus C_{3n}$ 漏算参数中，$n=29$ 的带符号 Davenport 常数为 8。与此前的 $n=15$ 结果一并得到短证明。另给三元平面中子集和集中程度的精确递推",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#ternary-fibres",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/ternary-fibres/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/ternary-fibres/verify.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/zero-sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/ternary-fibres.bib"
+  },
+  {
+    "id": "14",
+    "slug": "steiner-translation",
+    "topic": "steiner",
+    "kind": "family",
+    "title": "Cyclic Steiner orderings with translation symmetry",
+    "title_zh": "平移不变 Steiner 排序与六个非同条件构造",
+    "summary": "Under invariance by a one-position rotation the optimal window is determined for every admissible order v≥13. Six explicit designs illustrate what is possible without that requirement.",
+    "summary_zh": "当 Steiner 三元系的区组集合在沿给定排序旋转一格后保持不变时，全部允许阶数 $v\\ge13$ 的最佳窗口长度均已确定。去掉额外对称要求，在 27、33、45、51、63、69 点时分别达到 8、10、13、15、18、20",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#steiner-translation",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/translation-symmetry/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/translation-symmetry/step3-v27.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/steiner.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/steiner-translation.bib"
+  },
+  {
+    "id": "15",
+    "slug": "steiner-all-orders",
+    "topic": "steiner",
+    "kind": "theorem",
+    "title": "Cyclic Steiner window lengths over all admissible orders",
+    "title_zh": "所有允许点数下的循环 Steiner 分类",
+    "summary": "The optimum divided by v tends to 5/18. For v≥13 at most two consecutive values remain; four of six admissible residues modulo 18 have exact formulas.",
+    "summary_zh": "三元系循环窗口的最优比例沿所有允许点数都趋于 $5/18$。对每个 $v\\ge13$、$v\\equiv1,3\\pmod6$，还把精确值缩到至多两个相邻整数；模 18 的六种允许余数中，四种已有精确公式",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#steiner-all-orders",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/ALL-ADMISSIBLE",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/all-orders-check/AUDIT"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/all-orders-check/small_tails.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/steiner.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/steiner-all-orders.bib"
+  },
+  {
+    "id": "16",
+    "slug": "linear-steiner-bounds",
+    "topic": "steiner",
+    "kind": "bound",
+    "title": "Bounds for the linear Steiner window constant",
+    "title_zh": "普通 Steiner 排序的上下界",
+    "summary": "For Blackburn and Etzion's linear Problem 4, the limiting proportion lies between 28/97 and 3/10. Rational templates and upper-bound certificates are available.",
+    "summary_zh": "Blackburn–Etzion 问题 4 允许排成直线，两端不相连。最优比例的上极限已缩到 $[28/97,3/10]$；原文范围为 $[1/4,1/3]$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#linear-steiner-bounds",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/linear/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/linear/fractional_43.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/steiner.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/linear-steiner-bounds.bib"
+  },
+  {
+    "id": "17",
+    "slug": "steiner-cyclic-limsup",
+    "topic": "steiner",
+    "kind": "theorem",
+    "title": "The cyclic Steiner window limsup is 5/18",
+    "title_zh": "循环 Steiner 排序的最优渐近比例",
+    "summary": "For Blackburn and Etzion's cyclic Problem 5, the upper limit is 5/18. At orders 18x+7 the optimum is exactly 5x+3.",
+    "summary_zh": "Blackburn–Etzion（2021）问题 5 问，Steiner 三元系排成圆环时，在最有利的点数与排法中，保证任意连续窗口都避开指定三元组的长度，最多能占多大比例。所问上极限恰为 $5/18$，约 27.78%；原文把它界在 $1/4$ 与 $0.329$ 之间。另对每个 $x\\ge0$ 精确求得 $L_{\\rm cyc}(18x+7)=5x+3$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#steiner-cyclic-limsup",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/ASYMPTOTIC"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/verify_skolem_family.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/steiner.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/steiner-cyclic-limsup.bib"
+  },
+  {
+    "id": "18",
+    "slug": "reid-entropy",
+    "topic": "tilings",
+    "kind": "bound",
+    "title": "Certified bounds for rectangular L-tromino entropy",
+    "title_zh": "矩形 L 形三格骨牌的熵界",
+    "summary": "Integer strip certificates give 0.25270<h<0.30716 per lattice site. The exact constant remains open.",
+    "summary_zh": "整数条带证书给出每格熵的严格界 $0.25270<h<0.30716$。精确常数仍开放。",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#reid-entropy",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/reid-tromino-parity/strip-bounds/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/reid-tromino-parity/strip-bounds/strip_entropy.cpp",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/tilings.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/tilings.bib"
+  },
+  {
+    "id": "19",
+    "slug": "sts21",
+    "topic": "steiner",
+    "kind": "theorem",
+    "title": "No Steiner triple system of order 21 is cyclically 7-good",
+    "title_zh": "21 点 Steiner 三元系不容许循环 7-good 排序",
+    "summary": "A pair-weight argument rules out length seven. Erskine and Griggs supplied the sharp cyclically 6-good example.",
+    "summary_zh": "Erskine–Griggs（2022）问：有没有一个 21 点 Steiner 三元系，可以把点排成一圈，使任意连续 7 点都避开完整的指定三元组？不存在。指标的最优值恰好为 6，达到 6 的例子已由原作者给出",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#sts21",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/verify_21.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/steiner.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/steiner.bib"
+  },
+  {
+    "id": "20",
+    "slug": "mixed-three-five",
+    "topic": "zero-sums",
+    "kind": "family",
+    "title": "Four predictions for mixed ternary and quinary groups",
+    "title_zh": "Perez-Lavin 猜想 4.2.11 的四个数值",
+    "summary": "The first two values are 7 and 8. The third is 18 and the fourth is 24 or 25, refuting the last two predicted values. The fourth exact value remains open.",
+    "summary_zh": "Perez-Lavin 猜想 4.2.11 的四个预测依次为 7、8、17、23。前两个成立，第三个准确值为 18，第四个已证为 24 或 25，足以推翻 23",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#mixed-three-five",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/mixed-three-five/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/mixed-three-five/rank-blocks.json",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/zero-sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/mixed-three-five.bib"
+  },
+  {
+    "id": "21",
+    "slug": "odd-exponent",
+    "topic": "zero-sums",
+    "kind": "family",
+    "title": "Odd-exponent Davenport constants from classical coding bounds",
+    "title_zh": "经典编码定理对奇指数带符号零和的推论",
+    "summary": "Classical packing and coding bounds give D±(C₇³)=8, settle the cited odd-exponent predictions and give D±(C₂₃²)=9. The underlying bounds have earlier sources.",
+    "summary_zh": "Perez-Lavin 猜想 4.2.12 成立。$D_\\pm(C_7^3)=8$，且七元群在每个秩 $r\\ge3$ 都达不到计数上界。其问题 4.2.17 也获肯定解答，两个秩都至少 26 已足够。此外，2014 年论文点名的 $D_\\pm(C_{23}^2)=9$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#odd-exponent",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/odd-exponent/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/odd-exponent/verify_bounds.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/zero-sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/odd-exponent.bib"
+  },
+  {
+    "id": "22",
+    "slug": "davenport-small-groups",
+    "topic": "zero-sums",
+    "kind": "finite",
+    "title": "Plus-minus Davenport constants through group order 200",
+    "title_zh": "389 种小阶阿贝尔群的常数和证书",
+    "summary": "Of the 389 types, 381 attain the counting bound and eight do not. The exception C₃ ⊕ C₄₅ has value 7. The data include witnesses; many individual values have earlier sources.",
+    "summary_zh": "阶数不超过 200 的全部 389 个有限阿贝尔群同构类型中，381 个达到带符号 Davenport 常数的计数上界，8 个低于上界。Perez-Lavin 2021 年博士论文定理 4.3.3 的例外名单漏了 $C_3\\oplus C_{45}$，正确值为 7，按原表会得到 8",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#davenport-small-groups",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/small-orders/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/small-orders/witnesses-200.json",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/zero-sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/zero-sums.bib"
+  },
+  {
+    "id": "23",
+    "slug": "power-partitions",
+    "topic": "partitions",
+    "kind": "theorem",
+    "title": "Multiplicative inequalities for partitions into positive kth powers",
+    "title_zh": "所有正整数指数 k≥2 的幂分拆乘积比较",
+    "summary": "All comparisons are classified for positive arguments and k≥2. The sharp common thresholds are 8, 24 and 2^(k+1) for squares, cubes and higher powers respectively.",
+    "summary_zh": "$P_k(n)$ 为整数拆成正 $k$ 次幂之和的方案数。对所有 $k\\ge2$、所有正整数 $m,n$，给出 $P_k(m)P_k(n)$ 与 $P_k(m+n)$ 的完整比较。保证乘积严格更大的最小共同门槛是平方 8、立方 24、$k\\ge4$ 时 $2^{k+1}$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#power-partitions",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/power-partitions/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/power-partitions/verify_cubic_table.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/partitions.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/partitions.bib"
+  },
+  {
+    "id": "24",
+    "slug": "two-binary-coordinates",
+    "topic": "zero-sums",
+    "kind": "family",
+    "title": "Two binary coordinates in signed zero sums",
+    "title_zh": "两个二元坐标与三元秩的精确区间",
+    "summary": "For C₂² ⊕ C₃ʳ the exact values are given for r=0 through 17 and infinitely many higher-rank intervals. The first uncovered ranks are 18 and 19.",
+    "summary_zh": "对恰有两个二元坐标的群 $C_2^2\\oplus C_3^r$，求出 $r=0$ 至 $17$ 的全部带符号 Davenport 常数，以及无穷多个更高秩区间。$r=7$ 的值为 12，回答 Perez-Lavin 猜想 4.1.5 中的一个实例",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#two-binary-coordinates",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/two-binary/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/two-binary/seed_5_15.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/zero-sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/two-binary-coordinates.bib"
+  },
+  {
+    "id": "25",
+    "slug": "three-small-groups",
+    "topic": "zero-sums",
+    "kind": "finite",
+    "title": "A counterexample in three small plus-minus Davenport groups",
+    "title_zh": "一个混合群猜想的反例和三个精确值",
+    "summary": "For C₃³ ⊕ C₅ and C₃³ ⊕ C₇ the values are 7 and 8. The latter contradicts Perez-Lavin's Conjecture 4.3.2. The note also gives 8 for C₃ ⊕ C₇².",
+    "summary_zh": "Perez-Lavin 的博士论文猜想 4.3.2 预测两组的带符号 Davenport 常数都为 7。计算得 $D_\\pm(C_3^3\\oplus C_5)=7$、$D_\\pm(C_3^3\\oplus C_7)=8$，所以猜想在第二组失效。另有 $D_\\pm(C_3\\oplus C_7^2)=8$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#three-small-groups",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/THREE-SMALL-GROUPS"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/verify_small_groups.py",
+    "sources": [
+      "https://doi.org/10.13023/etd.2021.059"
+    ],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/zero-sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/three-small-groups.bib"
+  },
+  {
+    "id": "26",
+    "slug": "order-nine",
+    "topic": "zero-sums",
+    "kind": "family",
+    "title": "Signed zero sums in direct sums of groups of orders three and nine",
+    "title_zh": "C₃ 与 C₉ 直和群的带符号常数",
+    "summary": "The named C₃³ ⊕ C₉ instance has value 8. A block construction reaches the known upper bound r+4s+1 for C₃ʳ ⊕ C₉ˢ when r≥3s.",
+    "summary_zh": "Marchan 等人第 6.1 节点名的 $D_\\pm(C_3^3\\oplus C_9)=8$。用同一构造推广得 $D_\\pm(C_3^r\\oplus C_9^s)=r+4s+1$，条件为 $r\\ge3s$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#order-nine",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/ORDER-NINE"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/verify_block.py",
+    "sources": [
+      "https://arxiv.org/pdf/1308.3316#page=17"
+    ],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/zero-sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/order-nine.bib"
+  },
+  {
+    "id": "27",
+    "slug": "roy-square-partitions",
+    "topic": "partitions",
+    "kind": "theorem",
+    "title": "Roy's square-partition conjecture",
+    "title_zh": "Roy 的平方分拆乘积比较",
+    "summary": "The remaining rows with the smaller argument from 1 through 11 complete Roy's comparison for every pair of positive integers. Gajdzica settled the range with both arguments at least 12.",
+    "summary_zh": "Roy 猜想 3.2，整数拆成平方数之和的方案数记作 $P(n)$，对所有 $1\\le m\\le n$ 完全确定 $P(m)P(n)-P(m+n)$ 的符号，原文表 2 的等号及例外全部成立",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#roy-square-partitions",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/square-partitions/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/square-partitions/verify_period3600.py",
+    "sources": [
+      "https://doi.org/10.1007/s00026-026-00847-5"
+    ],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/partitions.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/roy-square-partitions.bib"
+  },
+  {
+    "id": "28",
+    "slug": "queens-side-four",
+    "topic": "queens",
+    "kind": "theorem",
+    "title": "Nonattacking queens on the ordinary hypercube of side four",
+    "title_zh": "普通边长 4 棋盘的全维皇后构造",
+    "summary": "For every d≥4 the maximum is 2^d. The note combines earlier bounds and finite placements and supplies a direct construction. The separate first public note has its own timestamp.",
+    "summary_zh": "普通边界、边长 4 的非攻击皇后，全部 $d\\ge4$，最多 $2^d$ 枚，覆盖来源中的猜想 26",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#queens-side-four",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/hypercube-queens/PRODUCT",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/hypercube-queens/PROOF.zh",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/hypercube-queens/LITERATURE.zh"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/hypercube-queens/seed5.txt",
+    "sources": [
+      "https://side-four-queens-preprint.light-heron-3721.chatgpt.site/"
+    ],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/queens-side-four.bib"
+  },
+  {
+    "id": "29",
+    "slug": "queen-domination",
+    "topic": "queens",
+    "kind": "family",
+    "title": "Two high-multiplicity queen domination numbers",
+    "title_zh": "Burchett 点名的两族高重数皇后支配",
+    "summary": "For even n≥4 the threshold 4n−8 gives n²−5 occupied squares. For odd n≥5 the threshold 4n−9 gives n²−7. The small boundary case is treated in the note.",
+    "summary_zh": "Burchett 第 5 节所列两种普通高重数支配，对全部指定边长得到精确公式",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#queen-domination",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-domination/QUEENS",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-domination/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-domination/results.json",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/queen-domination.bib"
+  },
+  {
+    "id": "30",
+    "slug": "difference-basis-104",
+    "topic": "difference-bases",
+    "kind": "finite",
+    "title": "A minimum difference basis for the dihedral group of order 104",
+    "title_zh": "104 阶二面体群的差基",
+    "summary": "The minimum is 16. The upper witness already existed; exhaustive elimination of size 15 supplies the matching lower bound.",
+    "summary_zh": "二面体群阶 104 的最小差基为 16",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#difference-basis-104",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/dihedral-difference-basis/RESULTS"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/dihedral-difference-basis/enumeration.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/difference-bases.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/difference-basis-104.bib"
+  },
+  {
+    "id": "31",
+    "slug": "difference-basis-80",
+    "topic": "difference-bases",
+    "kind": "finite",
+    "title": "A correction to the difference basis table at group order 80",
+    "title_zh": "80 阶二面体群的表项更正",
+    "summary": "A 13-element construction meets the published lower bound and corrects the entry 14. The companion notes give exact values at orders 168 and 456.",
+    "summary_zh": "80 阶二面体群的最小差基为 13。2019 年原文表 2 记作 14",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#difference-basis-80",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/dihedral-difference-basis/table-correction/D80"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/dihedral-difference-basis/table-correction/table_witnesses.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/difference-bases.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/difference-bases.bib"
+  },
+  {
+    "id": "32",
+    "slug": "queen-power-boards",
+    "topic": "queens",
+    "kind": "family",
+    "title": "Total queen domination on boards of side 17^a+1",
+    "title_zh": "n=17ᵃ+1 棋盘上的皇后全支配",
+    "summary": "For positive a, the threshold 3n−4 requires n²−(n−2)/2 queens at n=17^a+1. The note gives the exact construction.",
+    "summary_zh": "在要求每个格子都被至少 $3n-4$ 枚皇后覆盖的总支配问题中，所有 $n=17^a+1$ 的最优值为 $n^2-(n-2)/2$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#queen-power-boards",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/POWER-BOARDS"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/power_boards.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/queen-power-boards.bib"
+  },
+  {
+    "id": "33",
+    "slug": "queen-prime-families",
+    "topic": "queens",
+    "kind": "family",
+    "title": "Prime-indexed families for total queen domination",
+    "title_zh": "两族素因子参数的全支配与有限数表",
+    "summary": "Two prime-factor conditions give exact infinite families, with a separate table for 2≤n≤31. Earlier constructions of Yuan and Watson are identified in the prior-work note.",
+    "summary_zh": "在覆盖阈值为 $3n-4$ 的皇后全支配问题中，记 $h(n)$ 为上述阈值下最多可留的空格数。当 $M>1$ 的每个素因子均为 $1\\bmod 8$ 时，$h(M+1)=(M-1)/2$；当每个素因子均为 $1\\bmod12$ 或为 17 时，$h(2M+1)=M$。精确表覆盖 $2\\le n\\le31$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#queen-prime-families",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/PRIME-FAMILIES",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/RESULTS",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/REVIEW",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/PRIOR"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/small-primes-certified.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/queen-prime-families.bib"
+  },
+  {
+    "id": "34",
+    "slug": "total-domination-limit",
+    "topic": "queens",
+    "kind": "theorem",
+    "title": "Asymptotically sharp total queen domination",
+    "title_zh": "皇后全支配的渐近空格比例",
+    "summary": "At threshold 3n−4 the maximum number of empty squares divided by n tends to 1/2. A sublinear error bound covers all board sizes.",
+    "summary_zh": "以 $h(n)$ 表示覆盖阈值 $3n-4$ 下最多可留的空格数。不限 $n$ 的同余类，$h(n)/n\\to 1/2$，更具体地，$0\\le n/2-h(n)=O(n^{127/192})$。一般 $n$ 的精确值仍待确定",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#total-domination-limit",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/ASYMPTOTIC",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/PRIOR"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/border-30.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/total-domination-limit.bib"
+  },
+  {
+    "id": "35",
+    "slug": "modular-queens-nine",
+    "topic": "queens",
+    "kind": "family",
+    "title": "Toroidal queens on boards of side nine",
+    "title_zh": "边长 9 的高维环面皇后",
+    "summary": "For d≥3 the maximum is 3^d and the queen graph has chromatic number 3^d. The certificates give placements in the dimensions needed for the product construction.",
+    "summary_zh": "在边长 9、边界可绕回的皇后棋盘上，任意 $d\\ge3$ 维最多放 $3^d$ 枚互不攻击的皇后，攻击图的色数也是 $3^d$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#modular-queens-nine",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/modular-queens-nine/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/modular-queens-nine/verify_nine.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/modular-queens-nine.bib"
+  },
+  {
+    "id": "36",
+    "slug": "modular-queens-twelve",
+    "topic": "queens",
+    "kind": "family",
+    "title": "Toroidal queens on boards of side twelve",
+    "title_zh": "边长 12 的高维环面皇后",
+    "summary": "At side twelve the maximum is 4^d and the chromatic number is 3^d for all d≥3. Three is the first stabilization dimension.",
+    "summary_zh": "在边长 12 的环面棋盘上，每个维数 $d\\ge3$ 的最大皇后数恰为 $4^d$，色数恰为 $3^d$；三维就是公式成立的第一维",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#modular-queens-twelve",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/modular-queens/side-twelve/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/modular-queens/side-twelve/side12_words.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/queens.bib"
+  },
+  {
+    "id": "37",
+    "slug": "queens-multiples-three",
+    "topic": "queens",
+    "kind": "family",
+    "title": "High-dimensional modular queens at sides divisible by three",
+    "title_zh": "边长为三的倍数时的高维环面皇后",
+    "summary": "For every fixed side 3m the maximum is m^d and the chromatic number is 3^d for all sufficiently large dimensions. The dimension threshold can depend on the side.",
+    "summary_zh": "对每个固定的三的倍数 $n$，维数 $d$ 充分大时，边长 $n$ 的环面棋盘最多放 $(n/3)^d$ 枚互不攻击的皇后，色数恰为 $3^d$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#queens-multiples-three",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/modular-queens/MULTIPLES-OF-THREE",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/modular-queens/REVIEW"
+    ],
+    "asset": "",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/queens-multiples-three.bib"
+  },
+  {
+    "id": "38",
+    "slug": "reid-parity",
+    "topic": "tilings",
+    "kind": "family",
+    "title": "Two infinite families in Reid's L-tromino parity conjecture",
+    "title_zh": "Reid 铺砌奇偶性猜想的两个参数族",
+    "summary": "Parity conjecture B holds when one stretch parameter is 10 or 12 for every positive value of the other. The full conjecture remains open.",
+    "summary_zh": "Reid 的 L 形三格骨牌猜想 B 中，固定一个伸缩参数为 10 或 12 时，对每个正整数取值的另一参数，铺法数均为偶数",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#reid-parity",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/reid-tromino-parity/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/reid-tromino-parity/reid_certificate.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/tilings.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/reid-parity.bib"
+  },
+  {
+    "id": "39",
+    "slug": "reid-growth",
+    "topic": "tilings",
+    "kind": "theorem",
+    "title": "Growth-rate limits for Reid's stretched L-tromino regions",
+    "title_zh": "三种 L 形区域的铺砌增长率",
+    "summary": "The three limits exist and reduce to one rectangular entropy h. With Reid's normalizations the rates are 3h, 3h and 3h/2. Determining h exactly remains open.",
+    "summary_zh": "Reid 问的三种 L 形区域铺法增长率极限都存在。按每格自然对数计，令 $h$ 为方形矩形铺法的熵常数；以原文的 $mn$ 或 $n^2$ 归一化，一般拉伸和等比放大均为 $3h$，反射对称铺法为 $3h/2$",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#reid-growth",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/reid-tromino-parity/GROWTH",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/reid-tromino-parity/REVIEW"
+    ],
+    "asset": "",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/tilings.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/reid-growth.bib"
+  },
+  {
+    "id": "40",
+    "slug": "previous-constructions",
+    "topic": "queens",
+    "kind": "prior",
+    "title": "Earlier constructions for chessboard domination and difference bases",
+    "title_zh": "棋盘、差基中的已知构造",
+    "summary": "The even-board bishop double-domination argument, general dihedral difference-basis upper bound and several small toroidal queen placements had public predecessors. See the original sources.",
+    "summary_zh": "偶数棋盘象的二重支配；二面体群全局上界；环面小棋盘的若干皇后摆法",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#previous-constructions",
+    "notes": [],
+    "asset": "",
+    "sources": [
+      "https://www.lennart.page/publications/distance-shell-geometric-certificates/",
+      "https://github.com/dkR10528/dihedral-difference-bases/tree/dcdd244a4f9ca623c7288d9b14cda77108811f7e",
+      "https://github.com/Caleshu/math-conjectures/blob/7e649546fc5da1c853dbfdb4688d4c768de56dbf/ResearchNotes/ModularQueensSmallBoards.md"
+    ],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip"
+  },
+  {
+    "id": "41",
+    "slug": "queen-capacity-prior",
+    "topic": "queens",
+    "kind": "prior",
+    "title": "Earlier capacity results for side-three queens",
+    "title_zh": "边长 3 皇后首项增长率的编码先例",
+    "summary": "The leading exponential rate follows from earlier deterministic relay-channel and graph-family capacity results. Finite-dimensional certificates are listed separately.",
+    "summary_zh": "边长 3 的普通皇后棋盘，最大摆放数随维数增加的首项指数增长率",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#queen-capacity-prior",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/hypercube-queens/SIDE-THREE-PRIOR"
+    ],
+    "asset": "",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip"
+  },
+  {
+    "id": "42",
+    "slug": "queens-side-three-nine-dimensions",
+    "topic": "queens",
+    "kind": "finite",
+    "title": "An 89-queen ordinary side-three board in dimension nine",
+    "title_zh": "九维边长 3 普通棋盘的 89 枚皇后",
+    "summary": "A verified placement meets the known upper bound of 89. Under nontrivial board symmetry the optimum is 88. A separate note gives finite-dimensional face-packing bounds.",
+    "summary_zh": "边长 3 的普通九维棋盘，最多放 89 枚互不攻击的皇后；要求摆法有非平凡棋盘对称时最多为 88 枚",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#queens-side-three-nine-dimensions",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/hypercube-queens/side-three/README",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/hypercube-queens/side-three/disjoint-faces",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/hypercube-queens/side-three/sources"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/hypercube-queens/side-three/witness-89.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/queens-side-three-nine-dimensions.bib"
+  },
+  {
+    "id": "43",
+    "slug": "one-binary-prior",
+    "topic": "zero-sums",
+    "kind": "prior",
+    "title": "Prior formula for signed zero sums with one binary coordinate",
+    "title_zh": "一个二元坐标的既有全族公式",
+    "summary": "A previous research note establishes this full family using equivalent terminology. The concordance records the conventions and the offset between the constants.",
+    "summary_zh": "对一个二元坐标及任意多个三元坐标，保证非空带符号和为零的最小序列长度",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#one-binary-prior",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/RANK-ONE-PRIOR"
+    ],
+    "asset": "",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/zero-sums.zip"
+  },
+  {
+    "id": "18b",
+    "slug": "davenport-rank-five",
+    "topic": "zero-sums",
+    "kind": "bound",
+    "title": "Bounds for the plus-minus Davenport constant of C₇⁵",
+    "title_zh": "七元群秩五的两个候选值",
+    "summary": "The exact value is 13 or 14. The linear-programming and local obstructions narrow the feasible cases for 13 dissociated columns.",
+    "summary_zh": "精确值仍为 13 或 14。线性规划和局部证书约束了可能存在的 13 列构造。",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#davenport-rank-five",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/odd-exponent/rank-five-lp/README",
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/odd-exponent/rank-five-local/README"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/odd-exponent/rank-five-lp/upper.txt",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/zero-sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/davenport-rank-five.bib"
+  },
+  {
+    "id": "31b",
+    "slug": "difference-basis-168",
+    "topic": "difference-bases",
+    "kind": "finite",
+    "title": "A minimum difference basis for the group of order 168",
+    "title_zh": "168 阶二面体群的 19 元最优差基",
+    "summary": "Nineteen elements attain the cited lower bound for the symmetry group of an 84-gon.",
+    "summary_zh": "给出 19 个元素的构造，达到原文对正 84 边形对称群的下界。",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#difference-basis-168",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/dihedral-difference-basis/table-correction/D168"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/dihedral-difference-basis/table-correction/verify_168.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/difference-bases.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/difference-basis-168.bib"
+  },
+  {
+    "id": "31c",
+    "slug": "difference-basis-456",
+    "topic": "difference-bases",
+    "kind": "finite",
+    "title": "A minimum difference basis for the group of order 456",
+    "title_zh": "456 阶二面体群的 31 元最优差基",
+    "summary": "An explicit set of 31 elements covers the group by quotients; 30 elements cannot cover all 228 reflections.",
+    "summary_zh": "给出 31 个元素的显式差基；30 个元素的交叉配对不足以覆盖 228 个反射。",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#difference-basis-456",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/dihedral-difference-basis/table-correction/D456"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/dihedral-difference-basis/table-correction/verify_456.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/difference-bases.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/difference-basis-456.bib"
+  },
+  {
+    "id": "15b",
+    "slug": "steiner-18x3",
+    "topic": "steiner",
+    "kind": "family",
+    "title": "Exact cyclic Steiner window length at orders 18x+3",
+    "title_zh": "18x+3 阶的精确循环窗口长度",
+    "summary": "For x≥1 the optimum is 5x+1. The proof combines a construction with a matching upper bound.",
+    "summary_zh": "每个整数 x≥1 的最优循环窗口长度都是 5x+1。",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#steiner-18x3",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/FAMILY-18x3"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/steiner-sequencings/verify_18x3.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/steiner.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/steiner-18x3.bib"
+  },
+  {
+    "id": "33b",
+    "slug": "queen-13-powers",
+    "topic": "queens",
+    "kind": "family",
+    "title": "Total queen domination at sides 2·13^a+1",
+    "title_zh": "n=2·13ᵃ+1 的全支配构造",
+    "summary": "For positive a the maximum number of empty squares at threshold 3n−4 equals (n−1)/2.",
+    "summary_zh": "a 为正整数时，阈值 3n−4 所能留出的最大空格数为 (n−1)/2。",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#queen-13-powers",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/ODD-INFINITE"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/queen-total-domination/construct.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/queen-13-powers.bib"
+  },
+  {
+    "id": "42b",
+    "slug": "disjoint-cube-faces",
+    "topic": "queens",
+    "kind": "bound",
+    "title": "Packing disjoint cube faces with distinct directions",
+    "title_zh": "方向互异的立方体面的不交装箱",
+    "summary": "For disjoint k-faces with distinct free-coordinate sets, the maximum is within an absolute constant factor of the smaller of the direction and volume bounds.",
+    "summary_zh": "自由坐标集合互异时，能选取的不交 k 维面个数在常数因子意义下同时达到方向数与体积上界。",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#disjoint-cube-faces",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/hypercube-queens/side-three/disjoint-faces"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/hypercube-queens/side-three/check_disjoint_faces.py",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/queens.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/disjoint-cube-faces.bib"
+  },
+  {
+    "id": "24b",
+    "slug": "fixed-binary-rank",
+    "topic": "zero-sums",
+    "kind": "bound",
+    "title": "Signed zero sums at fixed binary rank",
+    "title_zh": "固定二元秩的带符号零和渐近式",
+    "summary": "At fixed s≥1 the constant for C₂ˢ ⊕ C₃ʳ is r+s log₃(r)+Oₛ(1). The exact rank-one formula has separate prior work.",
+    "summary_zh": "固定 s≥1、三元秩 r 增长时，常数为 r+s log₃(r)+Oₛ(1)。s=1 的精确公式另有先例。",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#fixed-binary-rank",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/signed-zero-sums/FIXED-BINARY-RANK"
+    ],
+    "asset": "",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/zero-sums.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/fixed-binary-rank.bib"
+  },
+  {
+    "id": "S1",
+    "slug": "cyclic-fourths-witnesses",
+    "topic": "words",
+    "kind": "data",
+    "title": "Cyclic abelian-fourth-power-free binary words through length 1000",
+    "title_zh": "长度 1 至 1000 的二进制循环词见证",
+    "summary": "There is a witness at every length from 1 to 1000 except 8. The archive contains 999 words; the checker tests every start and period and all 256 candidates at length 8. Existence at arbitrary lengths remains open.",
+    "summary_zh": "1 至 1000 中，除 8 外每个长度均有一个显式见证。验证器逐个检查所有起点和周期，并排除长度 8 的全部 256 个词；一般长度仍开放。",
+    "permalink": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results#cyclic-fourths-witnesses",
+    "notes": [
+      "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/cyclic-abelian-powers/lengths/LENGTHS"
+    ],
+    "asset": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/materials/cyclic-abelian-powers/lengths/words-through-1000.txt.gz",
+    "sources": [],
+    "topic_archive": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/reuse/words.zip",
+    "bibtex": "https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/citations/cyclic-fourths-witnesses.bib"
+  }
+]
