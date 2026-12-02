@@ -1,0 +1,8 @@
+size 2, affine orbits 5
+size 3, affine orbits 26
+size 4, affine orbits 275
+size 5, affine orbits 2275
+size 6, affine orbits 17226
+split 6+9, rooted sum covers 685, difference bases 0
+size 7, affine orbits 110169
+split 7+8, rooted sum covers 3081, difference bases 0

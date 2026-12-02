@@ -1,0 +1,27 @@
+# Independent audit of the near-half covering-sequence result
+
+Chung and Cooper use Hamming distance, an upper bound on covering radius, and length-n windows with indices read modulo the length of the generating string. These conventions allow more than one turn around the circle. Section 6 discusses the full feasible-length spectrum at (n,R)=(10,4). Section 5, Observation 6 already gives an impossibility criterion that includes every circumference dividing n at the present radius. [Original published article](https://fanchung.ucsd.edu/wp/debruijn.pdf) · [DOI](https://doi.org/10.1002/rsa.20033)
+
+## Exact minimum and domain
+
+For every positive even n, the asserted minimum at radius n/2−1 is correct. It is the first even integer m which does not divide n, equivalently 2 times the first positive nondivisor of n/2. For each even m=2k the word 0^k1^k works exactly when m does not divide n. It has full period m. Indeed its cyclic transitions consist of one upward and one downward transition, so a period must fix the unique upward transition. A candidate string of circumference m may have smaller fundamental period, which has no effect on the lower bounds below.
+
+If m divides n, every window has the same bit count. Accordingly one of the two constant targets has distance at least n/2 from every window. If an odd candidate m>1 is below the first even nondivisor, its predecessor m−1 divides n. Interpret its bits as signs and, if needed, exchange their names so the sum of the m signs is at least one. Every block of length m−1 comes from one full period by deleting a sign and has nonnegative sum. Every n-window is a concatenation of such blocks. It has nonpositive agreement correlation with the all-minus target. Length one fails as well.
+
+There is a further necessary condition at odd m. Every block of length m−1, m or m+1 has nonnegative sum under the same sign convention. Therefore no odd-m candidate succeeds if n is a sum of such lengths, equivalently if |n−qm|≤q for some positive integer q. This includes the m−1 argument without deciding all odd circumferences.
+
+## Direct proof of the precise radius of the square wave
+
+For even n and m, the covering radius of the square wave equals n/2−1 when m does not divide n, and equals n/2 otherwise. Write b_i for the sum of the target signs at positions equal to i modulo m. Its parity is that of the number of such positions. The b_i can independently take any integer values of the required parity between minus and plus that count.
+
+For m=2k, the correlation C_j at one alignment is twice the sum of the b_i in a cyclic interval of length k, minus their total. Thus C_{j+k}=−C_j and C_{j+1}−C_j=2(b_{j+k}−b_j). If all C_j vanish, each pair of opposite residue classes has the same parity. For n not divisible by m the exceptional residue classes with one extra position form a nonempty proper interval in the m-cycle. Translation by k does not preserve that interval, since it does not fix the interval's unique initial point. Thus some C_j is nonzero, another has opposite sign, and the largest is at least 2 because n is even. This proves the required coverage, with radius at most n/2−1.
+
+To exhibit a target at that precise radius, take b_i=0 whenever its count is even. The classes with odd counts form a cyclic interval whose length is even, because its length is congruent to n modulo 2. Choose b_i alternating +1,−1 along that interval, starting at its first point. The total is zero and every cyclic interval has sum between −1 and 1. One sees this by starting partial sums before the first +1, yielding only 0 and 1. Hence every C_j has absolute value at most 2. The previous paragraph guarantees a shift with value 2.
+
+For m dividing n all class counts coincide. Take all b_i=0 when the common count is even and all b_i=1 when it is odd. This gives vanishing correlation at every shift. Antipodality of the square wave always guarantees distance at most n/2, proving equality in this case. These arguments apply also for m>n and n=2, where some class counts may be zero.
+
+For completeness the same wave has covering radius (n−1)/2 for every positive odd n and even m. Antipodality gives this upper bound. To force equality, start a desired correlation sequence at c₀=1. For each j=0,…,k−1 compare the parities of the counts for j and j+k. If they coincide, set b_j=b_{j+k} to zero or one according to that parity and put c_{j+1}=c_j. Otherwise put zero in the even class and ±1 in the odd class so that b_{j+k}−b_j=−c_j, and put c_{j+1}=−c_j. The number of mismatched pairs is odd because the sum of all class counts is odd. Thus c_k=−1, and telescoping gives Σ_{j<k}(b_j−b_{j+k})=1. This validates the actual initial correlation C₀=1 and then C_j=c_j throughout the half-cycle. On the other half the values are their negatives. The target therefore has correlation of absolute value one at every shift. This odd-dimension calculation concerns this particular construction.
+
+## Independent finite test
+
+The companion script enumerates binary targets directly, takes the minimum Hamming distance over explicit square-wave rotations, and maximizes over targets. It checks all 140 pairs 1≤n≤14, m even with 2≤m≤20, including odd n, divisible m, m=n, and m>n. It then measures every candidate circular word at all circumferences m≤8 for even n through 8 and compares the observed minimum with the nondivisor formula. Run `python check_wave_radius.py`. No external software is required.

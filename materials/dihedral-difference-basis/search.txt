@@ -1,0 +1,2 @@
+6+9, orbits 16459, nodes 547837, witness false
+7+8, orbits 110169, nodes 11560062, witness false

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "For an individual result, use the BibTeX record linked from its topic page. This record describes the collection."
+type: dataset
+title: "Combinatorics notes: proofs, constructions and verification data"
+authors:
+  - family-names: Yang
+    given-names: Mingyu
+    website: https://github.com/namgnal
+version: "2026.12.03"
+date-released: 2026-12-03
+url: https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results
+repository-code: https://github.com/namgnal/combinatorics-notes
+keywords:
+  - combinatorics
+  - discrete mathematics
+  - reproducible research
