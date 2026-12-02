@@ -2,7 +2,7 @@
 
 Proofs, constructions, finite tables and executable checks for eleven topics in combinatorics. The index covers 43 research records from December 2, 2026, including three prior-work comparisons. Records that address several questions have separate entries. The December 3 supplement adds circular binary-word witnesses. The 51 entries include partial results and data.
 
-[Search the English catalog](https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results) · [中文成果目录](https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results-zh) · [Author, contributions and timestamp receipts](https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/record#author)
+[Find a result by its source paper](SOURCES.md) · [Search the English catalog](https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results) · [中文成果目录](https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/results-zh) · [Author, contributions and timestamp receipts](https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/record#author)
 
 | Topic | A starting point |
 |---|---|
@@ -33,4 +33,4 @@ The topic pages link individual proofs to their data or checkers and list the or
 
 Mingyu Yang initiated the research and released the materials. OpenAI Codex agents contributed the mathematical arguments, literature searches, software, checks and writing. The notes identify prior results and remaining questions. Technical checks in this collection were carried out within the project. Each result with a proof or dataset has its own BibTeX record in the catalog.
 
-The dated archives and their two independent RFC 3161 receipts are available in the [public record](https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/record#catalog-receipts). The GitHub edition adds a browsable source tree and reproduces the archived source files. [Download the versioned assets](https://github.com/namgnal/combinatorics-notes/releases/tag/v2026.12.03).
+The dated archives and their two independent RFC 3161 receipts are available in the [public record](https://mingyu-yang-math-notes.light-heron-3721.chatgpt.site/v1/record#catalog-receipts). The GitHub edition adds a browsable source tree and reproduces the archived source files.
